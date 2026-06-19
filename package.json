@@ -1,0 +1,26 @@
+{
+  "name": "app",
+  "version": "1.0.0",
+  "description": "A CLI platform that deploys, manages, and continuously validates multi-vendor SD-WAN fabrics across heterogeneous edge environments.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Dark1nBlade/Essence-Reaver.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Dark1nBlade/Essence-Reaver/issues"
+  },
+  "homepage": "https://github.com/Dark1nBlade/Essence-Reaver#readme",
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "commander": "^15.0.0",
+    "inquirer": "^14.0.2"
+  }
+}
